@@ -1,0 +1,59 @@
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 109.00 ms | Term lookup: hash table
+Query: "football"
+Avg Indexed Search Time: 0.0060 ms | Avg Linear Scan Time: 71.8000 ms
+Top Results (showing up to 10 of 125 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\224.txt (Doc 448 | Score: 7 | Matched: football)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\055.txt (Doc 279 | Score: 6 | Matched: football)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\114.txt (Doc 338 | Score: 6 | Matched: football)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\141.txt (Doc 365 | Score: 6 | Matched: football)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\024.txt (Doc 248 | Score: 5 | Matched: football)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\197.txt (Doc 421 | Score: 5 | Matched: football)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\238.txt (Doc 462 | Score: 5 | Matched: football)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\066.txt (Doc 290 | Score: 4 | Matched: football)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\208.txt (Doc 432 | Score: 4 | Matched: football)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\229.txt (Doc 453 | Score: 4 | Matched: football)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 109.00 ms | Term lookup: hash table
+Query: "tennis wimbledon!!!!"
+Avg Indexed Search Time: 0.0030 ms | Avg Linear Scan Time: 71.9000 ms
+Top Results (showing up to 12 of 62 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\073.txt (Doc 709 | Score: 9 | Matched: tennis, wimbledon)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\075.txt (Doc 711 | Score: 7 | Matched: tennis, wimbledon)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\012.txt (Doc 648 | Score: 6 | Matched: tennis, wimbledon)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\018.txt (Doc 654 | Score: 6 | Matched: tennis, wimbledon)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\027.txt (Doc 663 | Score: 5 | Matched: tennis, wimbledon)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\028.txt (Doc 664 | Score: 5 | Matched: tennis)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\029.txt (Doc 665 | Score: 4 | Matched: tennis)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\053.txt (Doc 689 | Score: 4 | Matched: tennis)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\042.txt (Doc 678 | Score: 3 | Matched: tennis, wimbledon)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\044.txt (Doc 680 | Score: 3 | Matched: tennis, wimbledon)
+  Rank 11: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\069.txt (Doc 705 | Score: 3 | Matched: wimbledon)
+  Rank 12: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\070.txt (Doc 706 | Score: 3 | Matched: wimbledon)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 109.00 ms | Term lookup: hash table
+Query: "goal goal"
+Avg Indexed Search Time: 0.0050 ms | Avg Linear Scan Time: 71.1000 ms
+Top Results (showing up to 10 of 104 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\205.txt (Doc 429 | Score: 11 | Matched: goal)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\189.txt (Doc 413 | Score: 8 | Matched: goal)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\214.txt (Doc 438 | Score: 7 | Matched: goal)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\142.txt (Doc 631 | Score: 7 | Matched: goal)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\012.txt (Doc 236 | Score: 5 | Matched: goal)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\123.txt (Doc 347 | Score: 5 | Matched: goal)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\208.txt (Doc 432 | Score: 5 | Matched: goal)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\132.txt (Doc 621 | Score: 5 | Matched: goal)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\014.txt (Doc 238 | Score: 4 | Matched: goal)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\015.txt (Doc 239 | Score: 4 | Matched: goal)
+====================================================
+
