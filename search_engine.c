@@ -52,7 +52,8 @@ int term_count = 0;
 int term_cap = 0;
 
 long collection_total_terms = 0;
-double last_build_time_ms = 0.0;
+double last_build_time_ms = -1.0;  /* -1 = not built this session */
+int built_with_hash = 1;
 
 static int hash_heads[HASH_SIZE];
 int use_hash = 1;
@@ -73,6 +74,26 @@ static void hash_insert(int idx) {
     hash_heads[h] = idx + 1;
 }
 
+/* print index build time */
+static void print_build_time(FILE *out, const char *label) {
+    if (last_build_time_ms >= 0.0)
+        fprintf(out, "%s%.2f ms (%s lookup)\n", label, last_build_time_ms, built_with_hash ? "hash" : "linear");
+    else
+        fprintf(out, "%sN/A (not built in this session)\n", label);
+}
+
+/* read a line from stdin, drop the newline and any extra characters */
+static int read_line(char *buf, size_t size) {
+    if (fgets(buf, (int)size, stdin) == NULL) return 0;
+    size_t len = strcspn(buf, "\r\n");
+    if (buf[len] == '\0') {
+        int c;
+        while ((c = getchar()) != '\n' && c != EOF) {}
+    }
+    buf[len] = '\0';
+    return 1;
+}
+
 /* Memory cleanup */
 void free_index(void) {
     if (index_table != NULL) {
@@ -84,6 +105,7 @@ void free_index(void) {
     }
     term_count = 0;
     term_cap = 0;
+    last_build_time_ms = -1.0;
     reset_hash();
 }
 
@@ -181,8 +203,7 @@ int load_single_file(const char *filepath) {
 void load_collection_from_list(void) {
     char list_path[256];
     printf("Enter collection list file (e.g., filelist.txt): ");
-    if (fgets(list_path, sizeof(list_path), stdin) == NULL) return;
-    list_path[strcspn(list_path, "\r\n")] = '\0';
+    if (!read_line(list_path, sizeof(list_path))) return;
 
     FILE *list_fp = fopen(list_path, "r");
     if (list_fp == NULL) {
@@ -333,6 +354,7 @@ void build_index_from_docs(void) {
     }
     clock_t end = clock();
     last_build_time_ms = ((double)(end - start) / CLOCKS_PER_SEC) * 1000.0;
+    built_with_hash = use_hash;
 
     printf("Index built in %.2f ms: %d documents, %ld total terms, %d unique terms.\n",
            last_build_time_ms, doc_count, collection_total_terms, term_count);
@@ -428,6 +450,7 @@ void load_index_from_file(const char *filename) {
         int cap = (pcount > 0) ? pcount : 1;
         t->postings = (Posting *)malloc((size_t)cap * sizeof(Posting));
         if (t->postings == NULL) {
+            printf("Error: Out of memory loading index.\n");
             term_count = i;
             break;
         }
@@ -587,8 +610,8 @@ void save_report_to_file(const char *query_str, const Query *q, SearchResult res
     fprintf(fp, "COMP1028 Search & Benchmark Report\n");
     fprintf(fp, "Collection: %d docs | %ld total terms | %d unique terms | %ld postings\n",
             doc_count, collection_total_terms, term_count, count_postings());
-    fprintf(fp, "Index Build Time: %.2f ms | Term lookup: %s\n",
-            last_build_time_ms, use_hash ? "hash table" : "linear");
+    print_build_time(fp, "Index Build Time: ");
+    fprintf(fp, "Search term lookup: %s\n", use_hash ? "hash table" : "linear");
     fprintf(fp, "Query: \"%s\"\n", query_str);
     fprintf(fp, "Avg Indexed Search Time: %.4f ms | Avg Linear Scan Time: ", idx_ms);
     if (scan_ms >= 0.0) fprintf(fp, "%.4f ms\n", scan_ms);
@@ -617,8 +640,7 @@ void run_search(void) {
 
     char query_input[256];
     printf("Enter search query: ");
-    if (fgets(query_input, sizeof(query_input), stdin) == NULL) return;
-    query_input[strcspn(query_input, "\r\n")] = '\0';
+    if (!read_line(query_input, sizeof(query_input))) return;
 
     Query q;
     parse_query(query_input, &q);
@@ -630,7 +652,7 @@ void run_search(void) {
     int top_k = TOP_K;
     char k_buf[32];
     printf("How many top results to display (default %d)? ", TOP_K);
-    if (fgets(k_buf, sizeof(k_buf), stdin) != NULL) {
+    if (read_line(k_buf, sizeof(k_buf))) {
         int parsed_k = 0;
         if (sscanf(k_buf, "%d", &parsed_k) == 1 && parsed_k > 0) {
             top_k = parsed_k;
@@ -688,8 +710,10 @@ void run_search(void) {
 
 static void print_summary_row(const char *label, double total_ms, int n, double worst_ms) {
     double avg = total_ms / n;
-    printf("  %-30s avg %.4f ms | worst %.4f ms | %.0f queries/s\n",
-           label, avg, worst_ms, avg > 0.0 ? 1000.0 / avg : 0.0);
+    if (avg > 0.0)
+        printf("  %-30s avg %.4f ms | worst %.4f ms | %.0f queries/s\n", label, avg, worst_ms, 1000.0 / avg);
+    else
+        printf("  %-30s avg %.4f ms | worst %.4f ms | too fast to measure\n", label, avg, worst_ms);
 }
 
 /* run queries from a file */
@@ -701,8 +725,7 @@ void run_batch_benchmark(void) {
 
     char path[256];
     printf("Enter query file (one query per line, e.g., queries.txt): ");
-    if (fgets(path, sizeof(path), stdin) == NULL) return;
-    path[strcspn(path, "\r\n")] = '\0';
+    if (!read_line(path, sizeof(path))) return;
 
     FILE *qf = fopen(path, "r");
     if (qf == NULL) {
@@ -751,7 +774,10 @@ void run_batch_benchmark(void) {
 
         if (have_text) printf("%-32.32s %7d %10.4f %10.4f %10.4f\n", line, matches, h, l, s);
         else printf("%-32.32s %7d %10.4f %10.4f %10s\n", line, matches, h, l, "N/A");
-        if (csv != NULL) fprintf(csv, "\"%s\",%d,%.4f,%.4f,%.4f\n", line, matches, h, l, s);
+        if (csv != NULL) {
+            if (have_text) fprintf(csv, "\"%s\",%d,%.4f,%.4f,%.4f\n", line, matches, h, l, s);
+            else fprintf(csv, "\"%s\",%d,%.4f,%.4f,N/A\n", line, matches, h, l);
+        }
     }
     fclose(qf);
     if (csv != NULL) fclose(csv);
@@ -763,7 +789,7 @@ void run_batch_benchmark(void) {
     }
     printf("\n--- Batch Summary (%d queries; indexed avg of %d runs, scan avg of %d runs) ---\n",
            n, INDEX_REPS, SCAN_REPS);
-    printf("  Index build time (%s lookup): %.2f ms\n", use_hash ? "hash" : "linear", last_build_time_ms);
+    print_build_time(stdout, "  Index build time: ");
     print_summary_row("Indexed search (hash lookup)", sum_h, n, worst_h);
     print_summary_row("Indexed search (linear lookup)", sum_l, n, worst_l);
     if (have_text) print_summary_row("Baseline linear scan", sum_s, n, worst_s);
@@ -781,7 +807,7 @@ void show_statistics(void) {
     printf("Total Terms in Corpus  : %ld\n", collection_total_terms);
     printf("Unique Indexed Terms   : %d\n", term_count);
     printf("Total Posting Entries  : %ld\n", count_postings());
-    printf("Index Build Time       : %.2f ms\n", last_build_time_ms);
+    print_build_time(stdout, "Index Build Time       : ");
     printf("Term Lookup Method     : %s\n", use_hash ? "hash table" : "linear scan");
 
     printf("\nSample Per-Document Term Counts (first 10 docs):\n");
@@ -811,7 +837,7 @@ void view_document(void) {
     char buf[32];
     int id = -1;
     printf("Enter DocID to view (0 to %d): ", doc_count - 1);
-    if (fgets(buf, sizeof(buf), stdin) == NULL) return;
+    if (!read_line(buf, sizeof(buf))) return;
     if (sscanf(buf, "%d", &id) != 1 || id < 0 || id >= doc_count) {
         printf("Invalid DocID.\n");
         return;
@@ -857,7 +883,7 @@ int main(void) {
         printf("0. Exit\n");
         printf("Select option: ");
 
-        if (fgets(line, sizeof(line), stdin) == NULL) break;
+        if (!read_line(line, sizeof(line))) break;
         if (sscanf(line, "%d", &choice) != 1) {
             printf("Invalid input. Please enter a number between 0 and 9.\n");
             continue;
