@@ -57,3 +57,98 @@ Top Results (showing up to 10 of 104 matches):
   Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\015.txt (Doc 239 | Score: 4 | Matched: goal)
 ====================================================
 
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 58.00 ms | Term lookup: hash table
+Query: "cricket"
+Avg Indexed Search Time: 0.0050 ms | Avg Linear Scan Time: 34.2000 ms
+Top Results (showing up to 10 of 85 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\069.txt (Doc 169 | Score: 12 | Matched: cricket)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\110.txt (Doc 210 | Score: 8 | Matched: cricket)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\096.txt (Doc 196 | Score: 7 | Matched: cricket)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\103.txt (Doc 203 | Score: 7 | Matched: cricket)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\106.txt (Doc 206 | Score: 7 | Matched: cricket)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\035.txt (Doc 135 | Score: 6 | Matched: cricket)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\047.txt (Doc 147 | Score: 6 | Matched: cricket)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\051.txt (Doc 151 | Score: 6 | Matched: cricket)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\085.txt (Doc 185 | Score: 6 | Matched: cricket)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\cricket\117.txt (Doc 217 | Score: 6 | Matched: cricket)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 58.00 ms | Term lookup: hash table
+Query: "tennis"
+Avg Indexed Search Time: 0.0020 ms | Avg Linear Scan Time: 34.0000 ms
+Top Results (showing up to 10 of 45 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\073.txt (Doc 709 | Score: 8 | Matched: tennis)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\028.txt (Doc 664 | Score: 5 | Matched: tennis)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\027.txt (Doc 663 | Score: 4 | Matched: tennis)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\029.txt (Doc 665 | Score: 4 | Matched: tennis)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\053.txt (Doc 689 | Score: 4 | Matched: tennis)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\083.txt (Doc 719 | Score: 3 | Matched: tennis)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\001.txt (Doc 637 | Score: 2 | Matched: tennis)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\012.txt (Doc 648 | Score: 2 | Matched: tennis)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\017.txt (Doc 653 | Score: 2 | Matched: tennis)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\tennis\018.txt (Doc 654 | Score: 2 | Matched: tennis)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 58.00 ms | Term lookup: hash table
+Query: "rugby"
+Avg Indexed Search Time: 0.0040 ms | Avg Linear Scan Time: 34.2000 ms
+Top Results (showing up to 10 of 86 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\012.txt (Doc 501 | Score: 20 | Matched: rugby)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\088.txt (Doc 577 | Score: 11 | Matched: rugby)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\077.txt (Doc 566 | Score: 8 | Matched: rugby)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\091.txt (Doc 580 | Score: 7 | Matched: rugby)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\075.txt (Doc 564 | Score: 6 | Matched: rugby)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\079.txt (Doc 568 | Score: 6 | Matched: rugby)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\102.txt (Doc 591 | Score: 6 | Matched: rugby)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\104.txt (Doc 593 | Score: 6 | Matched: rugby)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\124.txt (Doc 613 | Score: 6 | Matched: rugby)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\rugby\081.txt (Doc 570 | Score: 5 | Matched: rugby)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 58.00 ms | Term lookup: hash table
+Query: "athletics"
+Avg Indexed Search Time: 0.0020 ms | Avg Linear Scan Time: 34.1000 ms
+Top Results (showing up to 10 of 39 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\030.txt (Doc 29 | Score: 6 | Matched: athletics)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\043.txt (Doc 42 | Score: 6 | Matched: athletics)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\015.txt (Doc 14 | Score: 5 | Matched: athletics)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\017.txt (Doc 16 | Score: 3 | Matched: athletics)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\027.txt (Doc 26 | Score: 3 | Matched: athletics)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\034.txt (Doc 33 | Score: 3 | Matched: athletics)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\080.txt (Doc 79 | Score: 3 | Matched: athletics)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\004.txt (Doc 3 | Score: 2 | Matched: athletics)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\011.txt (Doc 10 | Score: 2 | Matched: athletics)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\athletics\013.txt (Doc 12 | Score: 2 | Matched: athletics)
+====================================================
+
+====================================================
+COMP1028 Search & Benchmark Report
+Collection: 737 docs | 260080 total terms | 13325 unique terms | 140871 postings
+Index Build Time: 58.00 ms | Term lookup: hash table
+Query: "football"
+Avg Indexed Search Time: 0.0070 ms | Avg Linear Scan Time: 34.0000 ms
+Top Results (showing up to 10 of 125 matches):
+  Rank 1: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\224.txt (Doc 448 | Score: 7 | Matched: football)
+  Rank 2: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\055.txt (Doc 279 | Score: 6 | Matched: football)
+  Rank 3: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\114.txt (Doc 338 | Score: 6 | Matched: football)
+  Rank 4: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\141.txt (Doc 365 | Score: 6 | Matched: football)
+  Rank 5: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\024.txt (Doc 248 | Score: 5 | Matched: football)
+  Rank 6: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\197.txt (Doc 421 | Score: 5 | Matched: football)
+  Rank 7: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\238.txt (Doc 462 | Score: 5 | Matched: football)
+  Rank 8: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\066.txt (Doc 290 | Score: 4 | Matched: football)
+  Rank 9: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\208.txt (Doc 432 | Score: 4 | Matched: football)
+  Rank 10: C:\Users\arshit sharma\Downloads\bbcsport\bbcsport\football\229.txt (Doc 453 | Score: 4 | Matched: football)
+====================================================
+
